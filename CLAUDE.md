@@ -38,10 +38,9 @@ SNAPSHOT maps current Darwin Core terms that the darwin_cloud vocabulary lacks (
 `degreeOfEstablishment`, `genericName`) and `oa:hasTarget` in the XLSX report, where `4.0.0` left
 them out with an ERROR per record. `log4j-to-slf4j` routes Apache POI's Log4j API logging to
 logback. `ffdq-api` is `3.0.0`, the first version
-without RDFBeans. The FilteredPush libraries are the SNAPSHOTs after their Java 17 releases (event_date_qc 3.2.0,
-sci_name_qc 1.3.0, geo_ref_qc 2.2.0, rec_occur_qc 1.2.0, on Maven Central): event_date_qc 3.2.1-SNAPSHOT,
-sci_name_qc 1.3.1-SNAPSHOT, geo_ref_qc 2.2.1-SNAPSHOT, rec_occur_qc 1.2.1-SNAPSHOT. Build them with
-`mvn install` first.
+without RDFBeans. The FilteredPush libraries are their releases on Maven Central: event_date_qc 3.2.0, sci_name_qc 1.3.1
+(the Catalogue of Life as the default taxonomic source authority), geo_ref_qc 2.2.0, rec_occur_qc 1.2.1
+(AnnoSys as the default annotation system for ISSUE_ANNOTATION_NOTEMPTY).
 
 The pom declares the GBIF and OSGeo repositories (the libraries use GBIF APIs and GeoTools, which are
 not on Maven Central), and pins the Jackson 2 BOM, `dwc-api`, and `slf4j-api` in `dependencyManagement`:
