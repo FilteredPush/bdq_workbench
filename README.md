@@ -6,6 +6,10 @@ BDQ Workbench takes DarwinCore Archive files or Darwin Core Data Package files a
 
 See: https://bdq.tdwg.org/
 
+DOI: 10.5281/zenodo.24354916
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24354916.svg)](https://doi.org/10.5281/zenodo.24354916)
+
 ## Example report graphics
 
 The images below come from the structured HTML report of one run on synthetic data: the bird
