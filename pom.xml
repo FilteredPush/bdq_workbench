@@ -5,7 +5,7 @@
 
     <groupId>org.filteredpush</groupId>
     <artifactId>bdq_workbench</artifactId>
-    <version>0.2.1-SNAPSHOT</version>
+    <version>0.2.1</version>
     <name>BDQ Workbench</name>
     <description>Desktop-oriented BDQ Workbench for policy-driven test execution</description>
 
@@ -103,7 +103,7 @@
         <dependency>
             <groupId>org.datakurator</groupId>
             <artifactId>kurator-ffdq</artifactId>
-            <version>4.0.1-SNAPSHOT</version>
+            <version>4.0.1</version>
         </dependency>
 
                 <dependency>

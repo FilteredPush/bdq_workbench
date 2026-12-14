@@ -31,10 +31,10 @@ mvn -q test -Dtest=ReflectionExecutionAdapterTest#someMethodName
 Integration tests (`*IT.java`, e.g. `WorkbenchFacadeIT`) are skipped by default (`dev` profile,
 `skipITs=true`); the `release` profile flips `skipITs` to `false` and runs them via failsafe.
 
-`kurator-ffdq` is `4.0.1-SNAPSHOT` (after the `4.0.0` release: report RDF aligned with bdqffdq,
+`kurator-ffdq` is `4.0.1` (`4.0.0` brought report RDF aligned with bdqffdq,
 Amendment values passed as maps (written as JSON), the public no-arg constructor of `Issue` (for
-Issues sheet coloring), and a thin library jar whose dependencies come through Maven); the
-SNAPSHOT maps current Darwin Core terms that the darwin_cloud vocabulary lacks (e.g. `pathway`,
+Issues sheet coloring), and a thin library jar whose dependencies come through Maven); `4.0.1`
+maps current Darwin Core terms that the darwin_cloud vocabulary lacks (e.g. `pathway`,
 `degreeOfEstablishment`, `genericName`) and `oa:hasTarget` in the XLSX report, where `4.0.0` left
 them out with an ERROR per record. `log4j-to-slf4j` routes Apache POI's Log4j API logging to
 logback. `ffdq-api` is `3.0.0`, the first version
@@ -49,10 +49,10 @@ the libraries' own pins are not passed on to applications.
 Run the application:
 
 ```bash
-java -jar target/bdq_workbench-0.2.1-SNAPSHOT.jar            # no options: opens the desktop GUI
-java -jar target/bdq_workbench-0.2.1-SNAPSHOT.jar --dataset path/to/dataset.zip --usecase-id https://rs.tdwg.org/bdquc/terms/Spatial-Temporal_Patterns   # headless run
-java -jar target/bdq_workbench-0.2.1-SNAPSHOT.jar --gui --dataset path/to/dataset.zip
-java -jar target/bdq_workbench-0.2.1-SNAPSHOT.jar --help
+java -jar target/bdq_workbench-0.2.1.jar            # no options: opens the desktop GUI
+java -jar target/bdq_workbench-0.2.1.jar --dataset path/to/dataset.zip --usecase-id https://rs.tdwg.org/bdquc/terms/Spatial-Temporal_Patterns   # headless run
+java -jar target/bdq_workbench-0.2.1.jar --gui --dataset path/to/dataset.zip
+java -jar target/bdq_workbench-0.2.1.jar --help
 ```
 
 Launch modes (`BdqWorkbenchApplication.run`): no options opens the GUI; options without `--gui`

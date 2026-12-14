@@ -312,7 +312,7 @@ public final class BdqWorkbenchApplication {
      * @param out stream to write the usage text to
      */
     private static void renderUsage(PrintStream out) {
-        out.println("Usage: java -jar target/bdq_workbench-0.2.1-SNAPSHOT.jar [options]");
+        out.println("Usage: java -jar target/bdq_workbench-0.2.1.jar [options]");
         out.println();
         out.println("With no options on a desktop environment, the GUI launcher opens. A run from the");
         out.println("command line needs --dataset and --usecase-id.");
