@@ -1,0 +1,11 @@
+{
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Morris, Paul J.",
+      "affiliation": "Museum of Comparative Zoology, Harvard University",
+      "orcid": "0000-0002-3673-444X"
+    }
+  ],
+  "license": "Apache-2.0"
+}
